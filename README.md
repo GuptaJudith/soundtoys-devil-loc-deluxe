@@ -62,3 +62,4 @@ Set the Blend knob to a fixed thirty percent and leave it there for a month. Lea
 Soundtoys and Devil Loc Deluxe are trademarks of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior and available controls may differ between plugin versions.
 
 <!-- m:af8aaf0061 -->
+
